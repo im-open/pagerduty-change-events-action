@@ -1,6 +1,6 @@
 import * as core from '@actions/core';
 import * as github from '@actions/github';
-import * as axios from 'axios';
+import axios from 'axios';
 
 async function sendChangeEvent(changeEvent) {
   try {
